@@ -1,0 +1,11 @@
+# This repo is public and serves GitHub Pages. Only the encrypted build
+# (index.html) belongs here. The files below would publish the span tables,
+# the application source, or the build password in plain text.
+app.html
+shell.html
+*.js
+*.py
+source/
+source.zip
+Patio_Compliance_Checker_offline*.html
+PROJECT_NOTES.md
